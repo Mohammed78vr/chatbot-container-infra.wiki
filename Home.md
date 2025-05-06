@@ -48,7 +48,7 @@ This solution enables the deployment of an intelligent RAG-based chatbot on Azur
 1. Clone the repository:
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/Mohammed78vr/chatbot-container-infra.git
 cd chatbot-container-infra/terraform-infra
 ```
 
